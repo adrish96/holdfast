@@ -1,0 +1,7 @@
+{
+  "name": "local.holdfast.bridge",
+  "description": "Lets the Holdfast extension read the current block",
+  "path": "/usr/local/libexec/holdfast/holdfast-bridge",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://kkkjagjdbocejdkpanhimpnefdhoangi/"]
+}

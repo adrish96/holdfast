@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3, "name": "Holdfast Phase 0 test", "version": "0.1", "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAo44aeelrslWj3R44PsObOTr4SahG50yFWihf9KbCopP4uSWPxwQUXkyhNSpzu1UE2s72fCYnRveoletRfipeilcoNqrAqJTbCrL9Jw23lBVLuVB9zIF5G3kABxhD9kqHtjD6osAjJgbX7JnYdmvVbcIIfmrlhZkmlInhSWzb35RvCgxW9c++bw6AvHgKP6Qql6+8vJaN4CLSIVlO9+rgJ4KidAwTWbvbcRQKfjJFPI0m33N3ch04Mfp3JPHwsMZTVC/czGro1pD9TwVAZnoUpPD6s6x7E6XnCAYzKH/9eq47UiuW6tqOsDyffLcYB2VMMFQmypPpgt041yeojhbYMwIDAQAB",
+  "permissions": ["declarativeNetRequestWithHostAccess", "nativeMessaging", "storage", "alarms"],
+  "host_permissions": ["*://*.x.com/*", "*://*.twitter.com/*", "*://*.reddit.com/*", "*://*.linkedin.com/*"],
+  "incognito": "split",
+  "background": {"service_worker": "bg.js"},
+  "web_accessible_resources": [{"resources": ["blocked.html"], "matches": ["*://*.x.com/*", "*://*.twitter.com/*", "*://*.reddit.com/*", "*://*.linkedin.com/*"]}]
+}

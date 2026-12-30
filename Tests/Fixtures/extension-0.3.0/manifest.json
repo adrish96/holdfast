@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Holdfast",
+  "version": "0.3.0",
+  "description": "Shows a calm block page on the sites you chose, during a block. It can reach only those sites.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAisYM7N+DyvHLlCogKzBosXRyPkNEeyAQZcPuyan5TgdtsFPggwMPNzgbSC8LvXu7Y8VkCgL0IUZTpl/lHGRvxGrZ4n4uG2JDvlQuxcjD1wIpXC7v3wnVlkwAWMyo6i1jcYE+Ol5iPaewArHR76sweVV7b8fEMSnAFykoLh9ZARDCg+XiOq+vZRYwt4N0QbcKxgP5sDjeoVdkEHlT+USQUNjxbCJOg6iUwVXAow36uOgtCBhuROsiC0p2GMxe0CzKTICHdFh47fqxZTw4L1VOZxZA4X2S4e2DiC1S1yNQYB//qCuJuA2tePZBcShOXHWshgs/mb2GMFPzzm0plUt6kQIDAQAB",
+  "minimum_chrome_version": "130",
+  "permissions": ["declarativeNetRequestWithHostAccess", "nativeMessaging", "storage", "alarms"],
+  "host_permissions": ["*://*.x.com/*", "*://*.twitter.com/*", "*://*.reddit.com/*", "*://*.linkedin.com/*"],
+  "optional_host_permissions": ["*://*/*"],
+  "incognito": "split",
+  "background": {"service_worker": "worker-0.3.0.js", "type": "module"},
+  "action": {"default_popup": "popup.html", "default_title": "Holdfast"},
+  "web_accessible_resources": [{"resources": ["hop.html"], "matches": ["<all_urls>"], "use_dynamic_url": true}]
+}

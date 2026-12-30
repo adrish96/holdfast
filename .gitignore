@@ -1,0 +1,17 @@
+.build/
+build/
+.DS_Store
+# Phase 0 built programs and leftovers
+phase0/clock/clock
+phase0/limits/probe
+phase0/limits/xpcprobe
+phase0/limits/hosts-copy
+# Local settings and secrets
+.claude/settings.local.json
+.env
+CLAUDE.local.md
+*.pem
+*.p12
+# Swift and Xcode leftovers
+.swiftpm/
+xcuserdata/

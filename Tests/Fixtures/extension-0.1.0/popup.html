@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Holdfast</title>
+<link rel="stylesheet" href="popup.css">
+<script type="module" src="popup.js"></script>
+</head>
+<body>
+<p id="main" role="status"></p>
+<div id="waiting"></div>
+<form id="form" hidden novalidate>
+<label for="site">Added a site to your list? Type it here so Holdfast can block it in Brave.</label>
+<div class="row"><input id="site" type="text" placeholder="example.com" autocomplete="off" autocapitalize="off" spellcheck="false"><button id="allow">Allow</button></div>
+<p class="small">Brave will ask if Holdfast can access this site. This lets it block the site. It cannot see any site you have not allowed.</p>
+</form>
+<p id="result" role="alert"></p>
+<div id="problems"></div>
+</body>
+</html>

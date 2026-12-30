@@ -1,0 +1,62 @@
+Holdfast installed checks
+macOS 27.2.1, commit ea977da, 27 December 2026
+1. Install. This puts Holdfast's files where only an administrator can change them.
+2. The way out. This is checked before anything else, so you can always end a block.
+Blocking X, Reddit and LinkedIn until 10:15.
+  PASS  E101 the block started within 0 s
+  PASS  E101 macOS sends x.com nowhere
+  PASS  E101 macOS sends www.linkedin.com nowhere
+The block has ended and your hosts file is clean. Your site list is kept. Reload any page that still does not open.
+  PASS  E108a rescue: the hosts file is exactly as before
+  PASS  E108a macOS finds x.com again
+  PASS  E108b rescue works with the service program gone
+  PASS  E108c rescue works with a damaged record
+3. A real block: refusals, damaged lines, and stopping the service by force.
+  PASS  E107a 'holdfast stop' is refused
+  PASS  E107a 'holdfast start --for 1m' is refused
+  PASS  E107a 'holdfast extend --by -5m' is refused
+  PASS  E107a 'holdfast remove x.com' is refused
+  PASS  E107a 'holdfast erase' is refused
+  PASS  E107a nothing changed
+  PASS  E111a uninstalling is refused during a block
+  PASS  E106 deleted lines came back in 1 s
+  PASS  E106 a changed line came back in 1 s
+  PASS  V01a the service has no network connection
+  PASS  B05 the service came back after five kills, 9 s after the last
+  PASS  E105a the end time is the same after the kills
+4. Files that only an administrator may change.
+  PASS  V05 checked 12 files
+  PASS  V05 only the service can read the block's record
+  PASS  V05 the service runs as administrator
+  PASS  V05 the app and the helper run as you
+5. The limits, tried as administrator by a stand-in for a hijacked service.
+  PASS  V11 macOS refused everything that it should
+connect out: no
+send a packet: no
+listen: no
+look up a name: no
+read a home file: no
+read another file here: no
+read another trust file: no
+read the password file: no
+talk to another service: no
+write to the system log: no
+write another data file: no
+write next to the hosts file: no
+write the trust file: no
+write its own program: no
+run a shell: no
+stop a process: no
+kill a process: no
+read the hosts file: yes
+write the hosts file: yes
+read the trust file: yes
+write its own data: yes
+send a hangup: yes
+6. The end of the block. Please wait, up to 3 minutes.
+  PASS  E104 the block ended 0 s after its time
+  PASS  E104 the hosts file is exactly as before
+  PASS  E104 macOS finds x.com again
+  PASS  V02 the block's files are gone
+  PASS  V10 the service stopped by itself
+29 passed, 0 failed. The details are in docs/reports/installed-checks-0.1.0.txt

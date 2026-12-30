@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>local.holdfast.daemon</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/sandbox-exec</string>
+		<string>-D</string>
+		<string>SERVICE=/usr/local/libexec/holdfast/holdfastd</string>
+		<string>-D</string>
+		<string>TRUST=/usr/local/libexec/holdfast/trust.json</string>
+		<string>-D</string>
+		<string>COMMAND=/usr/local/bin/holdfast</string>
+		<string>-D</string>
+		<string>APP=/usr/local/libexec/holdfast/Holdfast.app</string>
+		<string>-D</string>
+		<string>HOSTS=/private/etc/hosts</string>
+		<string>-D</string>
+		<string>DATA=/Library/Application Support/Holdfast</string>
+		<string>-f</string>
+		<string>/usr/local/libexec/holdfast/holdfastd.sb</string>
+		<string>/usr/local/libexec/holdfast/holdfastd</string>
+	</array>
+	<key>MachServices</key>
+	<dict>
+		<key>local.holdfast.daemon</key>
+		<true/>
+	</dict>
+	<!-- At startup it resumes a block, or stops after 20 seconds. -->
+	<key>RunAtLoad</key>
+	<true/>
+	<!-- Started again after a crash or a kill, but not after it stops by itself. -->
+	<key>KeepAlive</key>
+	<dict>
+		<key>SuccessfulExit</key>
+		<false/>
+	</dict>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>Umask</key>
+	<integer>63</integer>
+</dict>
+</plist>

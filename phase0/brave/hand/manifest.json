@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3, "name": "Holdfast Phase 0 hand test", "version": "0.1",
+  "permissions": ["declarativeNetRequestWithHostAccess", "nativeMessaging", "storage", "alarms"],
+  "host_permissions": ["*://*.x.com/*", "*://*.twitter.com/*", "*://*.reddit.com/*", "*://*.linkedin.com/*"],
+  "incognito": "split",
+  "background": {"service_worker": "bg.js"},
+  "action": {"default_popup": "popup.html", "default_title": "Holdfast test"}
+}

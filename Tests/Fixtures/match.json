@@ -1,0 +1,11 @@
+{
+  "blocked": {
+    "https://uk.linkedin.com/": "linkedin.com", "https://a.b.reddit.com/r/all": "reddit.com", "https://x.com/home": "x.com",
+    "https://pic.twitter.com/abc": "x.com", "HTTPS://WWW.REDDIT.COM./": "reddit.com", "https://www.reddit.com/settings": "reddit.com",
+    "https://amp.reddit.com/": "reddit.com", "https://www.linkedin.com/messaging/": "linkedin.com"
+  },
+  "allowed": [
+    "https://www.netflix.com/", "https://netflix.com/", "https://notreddit.com/", "https://reddit.com.example.org/", "https://t.co/abc",
+    "https://www.google.com/search?q=reddit.com", "https://web.archive.org/web/2024/https://www.reddit.com/", "https://reddit.com@example.org/"
+  ]
+}

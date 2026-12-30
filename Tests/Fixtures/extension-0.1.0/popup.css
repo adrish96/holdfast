@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; }
+body { width: 20rem; margin: 0; padding: 0.9rem; font: 13px/1.45 -apple-system, system-ui, sans-serif;
+  background: light-dark(#ffffff, #242426); color: light-dark(#1c1c1e, #f2f2f0); }
+p { margin: 0 0 0.6rem; }
+p:empty { display: none; }
+#main { font-weight: 600; }
+.row { display: flex; gap: 0.5rem; margin: 0.5rem 0; }
+input { flex: 1; min-width: 0; font: inherit; padding: 0.3rem 0.5rem; }
+button { font: inherit; padding: 0.3rem 0.8rem; }
+.small { color: light-dark(#55555a, #b4b4b8); }
